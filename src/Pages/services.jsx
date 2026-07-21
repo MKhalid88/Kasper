@@ -85,14 +85,14 @@ function Services() {
 
         <div className="absolute inset-0">
           <img
-            src="/src/assets/design-features.jpg"
+            src="src/assets/design-features.jpg"
             alt="Kasper Art Landing"
             className="w-full h-full object-cover"
           />
         </div>
         <div className="absolute inset-0 hidden lg:block">
           <img
-            src="/src/assets/mobile.png"
+            src="src/assets/mobile.png"
             alt="Kasper Art Landing"
             className="absolute bottom-0 left-0 translate-x-1/2 translate-y-1/6 z-20"
           />

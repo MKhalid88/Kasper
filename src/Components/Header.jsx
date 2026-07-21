@@ -13,7 +13,7 @@ function Header() {
       <div className="container mx-auto flex justify-between items-center px-4">
         <a href="/" className="w-24 md:w-32 block">
           <img
-            src="/src/assets/logo.png"
+            src="src/assets/logo.png"
             alt="Kasper Logo"
             className="w-full h-auto"
           />

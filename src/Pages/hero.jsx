@@ -5,7 +5,7 @@ function Hero() {
 
       <div className="absolute inset-0">
         <img
-          src="/src/assets/landing.jpg"
+          src="src/assets/landing.jpg"
           alt="Kasper Art Landing"
           className="w-full h-full object-cover"
         />

@@ -11,56 +11,56 @@ const navLinks = [
 const imageCard = [
   {
     id: 1,
-    img: "/src/assets/shuffle-01.jpg",
+    img: "src/assets/shuffle-01.jpg",
     title: "Minimalist Branding",
     content:
       "A clean and modern corporate visual identity crafted for a contemporary art gallery.",
   },
   {
     id: 2,
-    img: "/src/assets/shuffle-02.jpg",
+    img: "src/assets/shuffle-02.jpg",
     title: "Zenith Mobile App",
     content:
       "User interface and experience design for a next-generation lifestyle and wellness application.",
   },
   {
     id: 3,
-    img: "/src/assets/shuffle-03.jpg",
+    img: "src/assets/shuffle-03.jpg",
     title: "Urban Photography",
     content:
       "A breathtaking series of street and architectural photography capturing city souls.",
   },
   {
     id: 4,
-    img: "/src/assets/shuffle-04.jpg",
+    img: "src/assets/shuffle-04.jpg",
     title: "E-Commerce Platform",
     content:
       "A sleek, responsive, and highly interactive web design built for a premium fashion brand.",
   },
   {
     id: 5,
-    img: "/src/assets/shuffle-05.jpg",
+    img: "src/assets/shuffle-05.jpg",
     title: "Creative Print Poster",
     content:
       "Bold typography and abstract illustrations combined for an international design festival.",
   },
   {
     id: 6,
-    img: "/src/assets/shuffle-06.jpg",
+    img: "src/assets/shuffle-06.jpg",
     title: "Abstract Digital Art",
     content:
       "Exploring the boundaries of colors and fluid dynamics through modern digital illustration.",
   },
   {
     id: 7,
-    img: "/src/assets/shuffle-07.jpg",
+    img: "src/assets/shuffle-07.jpg",
     title: "Crypto Dashboard UX",
     content:
       "Simplifying complex financial data into a clean, intuitive, and user-friendly web interface.",
   },
   {
     id: 8,
-    img: "/src/assets/shuffle-08.jpg",
+    img: "src/assets/shuffle-08.jpg",
     title: "Premium Product Packaging",
     content:
       "Eco-friendly and luxury packaging design that elevates the unboxing experience.",
@@ -95,7 +95,11 @@ function Portfolio() {
               className="border-2 rounded-4xl border-gray-200 overflow-hidden"
               key={item.id}
             >
-              <img src={item.img} alt="" className="w-full h-48 object-cover hover:scale-105 transition duration-300 ease-in-out" />
+              <img
+                src={item.img}
+                alt=""
+                className="w-full h-48 object-cover hover:scale-105 transition duration-300 ease-in-out"
+              />
               <div className="px-6 py-4">
                 <h1 className="text-xl my-2 text-sky-500">{item.title}</h1>
                 <p className="text-gray-400">{item.content}</p>

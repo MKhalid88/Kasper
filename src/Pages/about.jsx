@@ -14,14 +14,14 @@ const aboutData = [
 const cardData = [
   {
     id: 1,
-    image: "/src/assets/skills-01.jpg",
+    image: "src/assets/skills-01.jpg",
     content:
       "Kasper team completely transformed our digital presence. Their artistic vision combined with top-tier development exceeded our expectations.",
     name: "John Doe, CEO of Alpha Tech",
   },
   {
     id: 2,
-    image: "/src/assets/skills-02.jpg",
+    image: "src/assets/skills-02.jpg",
     content:
       "The attention to detail and creative execution they brought to our branding project was outstanding. Absolute masters of their craft.",
     name: "Sarah, Creative Director",
@@ -118,7 +118,7 @@ function About() {
 
         <div className="absolute inset-0">
           <img
-            src="/src/assets/stats.png"
+            src="src/assets/stats.png"
             alt="Kasper Art Landing"
             className="w-full h-full object-cover"
           />

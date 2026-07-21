@@ -10,7 +10,7 @@ function Footer() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(56,189,248,0.05),transparent_60%)]"></div>
 
       <div className="container mx-auto px-4 relative z-10 flex flex-col justify-center items-center gap-6 text-center">
-          <img src="/src/assets/logo.png" alt="" />
+        <img src="src/assets/logo.png" alt="" />
 
         <p className="text-gray-400 text-sm max-w-sm tracking-wide uppercase">
           We Are Social
