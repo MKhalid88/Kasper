@@ -1,5 +1,14 @@
 import NavSection from "../Components/NavSection";
 
+import ShuffleImage1 from "../assets/shuffle-01.jpg";
+import ShuffleImage2 from "../assets/shuffle-02.jpg";
+import ShuffleImage3 from "../assets/shuffle-03.jpg";
+import ShuffleImage4 from "../assets/shuffle-04.jpg";
+import ShuffleImage5 from "../assets/shuffle-05.jpg";
+import ShuffleImage6 from "../assets/shuffle-06.jpg";
+import ShuffleImage7 from "../assets/shuffle-07.jpg";
+import ShuffleImage8 from "../assets/shuffle-08.jpg";
+
 const navLinks = [
   { id: 1, title: "All" },
   { id: 2, title: "App" },
@@ -11,56 +20,56 @@ const navLinks = [
 const imageCard = [
   {
     id: 1,
-    img: "src/assets/shuffle-01.jpg",
+    img: ShuffleImage1,
     title: "Minimalist Branding",
     content:
       "A clean and modern corporate visual identity crafted for a contemporary art gallery.",
   },
   {
     id: 2,
-    img: "src/assets/shuffle-02.jpg",
+    img: ShuffleImage2,
     title: "Zenith Mobile App",
     content:
       "User interface and experience design for a next-generation lifestyle and wellness application.",
   },
   {
     id: 3,
-    img: "src/assets/shuffle-03.jpg",
+    img: ShuffleImage3,
     title: "Urban Photography",
     content:
       "A breathtaking series of street and architectural photography capturing city souls.",
   },
   {
     id: 4,
-    img: "src/assets/shuffle-04.jpg",
+    img: ShuffleImage4,
     title: "E-Commerce Platform",
     content:
       "A sleek, responsive, and highly interactive web design built for a premium fashion brand.",
   },
   {
     id: 5,
-    img: "src/assets/shuffle-05.jpg",
+    img: ShuffleImage5,
     title: "Creative Print Poster",
     content:
       "Bold typography and abstract illustrations combined for an international design festival.",
   },
   {
     id: 6,
-    img: "src/assets/shuffle-06.jpg",
+    img: ShuffleImage6,
     title: "Abstract Digital Art",
     content:
       "Exploring the boundaries of colors and fluid dynamics through modern digital illustration.",
   },
   {
     id: 7,
-    img: "src/assets/shuffle-07.jpg",
+    img: ShuffleImage7,
     title: "Crypto Dashboard UX",
     content:
       "Simplifying complex financial data into a clean, intuitive, and user-friendly web interface.",
   },
   {
     id: 8,
-    img: "src/assets/shuffle-08.jpg",
+    img: ShuffleImage8,
     title: "Premium Product Packaging",
     content:
       "Eco-friendly and luxury packaging design that elevates the unboxing experience.",

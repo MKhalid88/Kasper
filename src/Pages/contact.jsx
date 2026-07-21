@@ -16,7 +16,6 @@ function Contact() {
   function handleSubmit(e) {
     e.preventDefault();
     
-    // التحقق من أن الحقول ليست فارغة (حماية بسيطة)
     if (!data.name || !data.email || !data.textarea) {
       alert("Please fill in all fields!");
       return;
@@ -25,7 +24,6 @@ function Contact() {
     setSubmit(true);
     console.log("تم التسجيل بنجاح:", data);
     
-    // إعادة تعيين الحقول بعد الإرسال الناجح
     setData({ name: "", email: "", textarea: "" });
   }
 

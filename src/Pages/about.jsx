@@ -4,6 +4,10 @@ import { GiCoffeeCup } from "react-icons/gi";
 import { IoIosMail } from "react-icons/io";
 import { GiTrophyCup } from "react-icons/gi";
 
+import SkillsImage1 from "../assets/skills-01.jpg";
+import SkillsImage2 from "../assets/skills-02.jpg";
+import StatesImage from "../assets/stats.png";
+
 const aboutData = [
   { id: 1, icon: FaFolder, title: "256", content: "Completed Projects" },
   { id: 2, icon: GiCoffeeCup, title: "1.236", content: "Coffee Drinks" },
@@ -14,14 +18,14 @@ const aboutData = [
 const cardData = [
   {
     id: 1,
-    image: "src/assets/skills-01.jpg",
+    image: SkillsImage1,
     content:
       "Kasper team completely transformed our digital presence. Their artistic vision combined with top-tier development exceeded our expectations.",
     name: "John Doe, CEO of Alpha Tech",
   },
   {
     id: 2,
-    image: "src/assets/skills-02.jpg",
+    image: SkillsImage2,
     content:
       "The attention to detail and creative execution they brought to our branding project was outstanding. Absolute masters of their craft.",
     name: "Sarah, Creative Director",
@@ -118,7 +122,7 @@ function About() {
 
         <div className="absolute inset-0">
           <img
-            src="src/assets/stats.png"
+            src={StatesImage}
             alt="Kasper Art Landing"
             className="w-full h-full object-cover"
           />

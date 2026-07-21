@@ -1,3 +1,5 @@
+import HeroImage from "../assets/landing.jpg";
+
 function Hero() {
   return (
     <section className="relative min-h-screen w-full overflow-hidden">
@@ -5,7 +7,7 @@ function Hero() {
 
       <div className="absolute inset-0">
         <img
-          src="src/assets/landing.jpg"
+          src={HeroImage}
           alt="Kasper Art Landing"
           className="w-full h-full object-cover"
         />

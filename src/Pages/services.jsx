@@ -7,6 +7,9 @@ import { GrPaint } from "react-icons/gr";
 import { CgScreen } from "react-icons/cg";
 import { BsBrowserChrome } from "react-icons/bs";
 
+import designFeaturesImg from "../assets/design-features.jpg";
+import mobileImg from "../assets/mobile.png";
+
 const servicesData = [
   {
     id: 1,
@@ -85,14 +88,14 @@ function Services() {
 
         <div className="absolute inset-0">
           <img
-            src="src/assets/design-features.jpg"
+            src={designFeaturesImg}
             alt="Kasper Art Landing"
             className="w-full h-full object-cover"
           />
         </div>
         <div className="absolute inset-0 hidden lg:block">
           <img
-            src="src/assets/mobile.png"
+            src={mobileImg}
             alt="Kasper Art Landing"
             className="absolute bottom-0 left-0 translate-x-1/2 translate-y-1/6 z-20"
           />
